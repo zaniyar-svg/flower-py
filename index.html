@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#040203">
+  <meta name="description" content="Glowing Lilies — an animated botanical light artwork.">
+  <title>Glowing Lilies — Diamond Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="stage" aria-label="Animated glowing lilies artwork">
+    <canvas id="art" aria-label="Two luminous pink lilies with leaves, mist and sparkling particles"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Glowing Lilies home"><span class="brand-mark">✳</span><span>DIAMOND<span class="muted">ART</span></span></a>
+      <span class="live"><i></i> LIVE ARTWORK</span>
+    </header>
+    <div class="art-caption">
+      <p class="eyebrow">BOTANICAL STUDY <span>— 001</span></p>
+      <h1>Glowing<br><em>Lilies.</em></h1>
+      <p class="sub">A little light, blooming in the dark.</p>
+    </div>
+    <footer class="hud">
+      <div class="signature">diamondart.dev</div>
+      <div class="stats"><span>BLOOM <b>96%</b></span><span>GLOW <b>100%</b></span><span id="fps">LIVE</span></div>
+    </footer>
+    <nav class="controls" aria-label="Artwork controls">
+      <button id="pause" title="Pause animation" aria-label="Pause animation"><span id="pauseIcon">Ⅱ</span></button>
+      <button id="save" title="Save artwork as PNG" aria-label="Save artwork as PNG">↓</button>
+      <button id="full" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button>
+    </nav>
+    <div class="hint">DRAG TO EXPLORE <span>·</span> TAP TO SPARK</div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
